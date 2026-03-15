@@ -10,7 +10,7 @@ A full-stack nature journaling app with LLM-powered emotion analysis. Users log 
 |---|---|
 | Backend | Node.js + Express |
 | Database | MongoDB + Mongoose |
-| LLM | Google Gemini 1.5 Flash |
+| LLM | Google Gemini-3-Flash-Preview |
 | Frontend | React + Vite |
 
 ---
